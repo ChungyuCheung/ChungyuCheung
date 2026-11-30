@@ -7,7 +7,7 @@
 | List | 收錄內容 |
 | --- | --- |
 | [🤖 AI & Coding](https://github.com/stars/ChungyuCheung/lists/ai-coding) | AI 助手、編程 Agent、IDE 擴充、工作台、用量同額度工具。 |
-| [🔌 AI Models & APIs](https://github.com/stars/ChungyuCheung/lists/ai-models-apis) | 模型、推理服務、API 相容層、路由同 AI 服務比價。 |
+| [🧠 AI Models & APIs](https://github.com/stars/ChungyuCheung/lists/ai-models-apis) | 模型、推理服務、API 相容層、路由同 AI 服務比價。 |
 | [🌍 Browsers & Web Tools](https://github.com/stars/ChungyuCheung/lists/browsers-web-tools) | 瀏覽器、擴充及通用網頁工具。 |
 | [🐳 Containers](https://github.com/stars/ChungyuCheung/lists/containers) | Docker、Compose、容器執行環境、映像倉庫同鏡像工具。 |
 | [🗃️ Database](https://github.com/stars/ChungyuCheung/lists/database) | 資料庫、資料查詢、管理同轉換。 |

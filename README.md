@@ -17,7 +17,7 @@
 | [😜 Funny](https://github.com/stars/ChungyuCheung/lists/funny) | 覺得有趣、想留低試玩嘅小工具同項目。 |
 | [📱 iOS & Android](https://github.com/stars/ChungyuCheung/lists/ios-android) | 手機應用、系統工具同裝置管理。 |
 | [☸️ Kubernetes](https://github.com/stars/ChungyuCheung/lists/kubernetes) | Kubernetes 叢集部署、編排、管理工具同教學。 |
-| [🎵 Media & Downloads](https://github.com/stars/ChungyuCheung/lists/media-downloads) | 音訊、影片、媒體庫、創作同下載。 |
+| [🎵 Media](https://github.com/stars/ChungyuCheung/lists/media) | 音樂同影片播放、剪輯、相片管理同媒體庫。 |
 | [📨 Messaging & Feeds](https://github.com/stars/ChungyuCheung/lists/messaging-feeds) | 聊天、電郵、RSS 同通知工具。 |
 | [📊 Monitoring & Observability](https://github.com/stars/ChungyuCheung/lists/monitoring-observability) | 伺服器監控、指標、日誌同告警。 |
 | [🛜 Networking & Diagnostics](https://github.com/stars/ChungyuCheung/lists/networking-diagnostics) | 網絡排障、測速、連線同流量分析。 |
@@ -32,6 +32,7 @@
 | [💸 Side Income](https://github.com/stars/ChungyuCheung/lists/side-income) | 留低用嚟做副業、接案或增加收入嘅項目。 |
 | [💾 Storage & Backup](https://github.com/stars/ChungyuCheung/lists/storage-backup) | 檔案儲存、同步、備份同還原。 |
 | [📺 TV](https://github.com/stars/ChungyuCheung/lists/tv) | 電視直播、IPTV 播放器、頻道清單同 EPG。 |
+| [🛠️ Utilities](https://github.com/stars/ChungyuCheung/lists/utilities) | 下載器、截圖、檔案傳輸同日常實用工具。 |
 | [🧱 Virtualization](https://github.com/stars/ChungyuCheung/lists/virtualization) | 虛擬機、虛擬化管理同 Proxmox。 |
 | [🔗 VPN & Tunnels](https://github.com/stars/ChungyuCheung/lists/vpn-tunnels) | VPN、隧道同組網工具。 |
 | [🔒 Web Servers & TLS](https://github.com/stars/ChungyuCheung/lists/web-servers-tls) | Web 伺服器、反向代理同憑證管理。 |

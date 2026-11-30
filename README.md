@@ -14,6 +14,7 @@
 | [🧰 Desktop & Developer Tools](https://github.com/stars/ChungyuCheung/lists/desktop-developer-tools) | 桌面工具、CLI、終端、編輯器同開發輔助。 |
 | [🧭 DNS & GeoIP](https://github.com/stars/ChungyuCheung/lists/dns-geoip) | DNS、域名解析、地理 IP 資料同相關模組。 |
 | [💹 Finance & Markets](https://github.com/stars/ChungyuCheung/lists/finance-markets) | 投資、金融市場、行情同預算工具。 |
+| [😜 Funny](https://github.com/stars/ChungyuCheung/lists/funny) | 覺得有趣、想留低試玩嘅小工具同項目。 |
 | [📱 iOS & Android](https://github.com/stars/ChungyuCheung/lists/ios-android) | 手機應用、系統工具同裝置管理。 |
 | [☸️ Kubernetes](https://github.com/stars/ChungyuCheung/lists/kubernetes) | Kubernetes 叢集部署、編排、管理工具同教學。 |
 | [🎵 Media & Downloads](https://github.com/stars/ChungyuCheung/lists/media-downloads) | 音訊、影片、媒體庫、創作同下載。 |
@@ -21,6 +22,7 @@
 | [📊 Monitoring & Observability](https://github.com/stars/ChungyuCheung/lists/monitoring-observability) | 伺服器監控、指標、日誌同告警。 |
 | [🛜 Networking & Diagnostics](https://github.com/stars/ChungyuCheung/lists/networking-diagnostics) | 網絡排障、測速、連線同流量分析。 |
 | [📝 Notes & Documents](https://github.com/stars/ChungyuCheung/lists/notes-documents) | 筆記、知識庫、文件及寫作工具。 |
+| [🐯 Project](https://github.com/stars/ChungyuCheung/lists/project) | 想留待日後研究或實作嘅專案。 |
 | [🌐 Proxy Clients](https://github.com/stars/ChungyuCheung/lists/proxy-clients) | 代理用戶端、核心及相關工具。 |
 | [📜 Proxy Rules](https://github.com/stars/ChungyuCheung/lists/proxy-rules) | 代理分流規則、設定檔、訂閱及轉換。 |
 | [🗼 Proxy Servers](https://github.com/stars/ChungyuCheung/lists/proxy-servers) | 代理伺服器、部署同管理面板。 |
